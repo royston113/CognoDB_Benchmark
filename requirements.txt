@@ -1,0 +1,15 @@
+# Bolt/Cypher driver — used for CognoDB, Neo4j AuraDB, and Memgraph Cloud
+neo4j==5.28.1
+
+# FalkorDB — Cypher over the Redis protocol
+falkordb==1.0.10
+
+# ArangoDB — AQL
+python-arango==8.1.2
+
+# Shared harness / analysis
+python-dotenv==1.0.1
+numpy==1.26.4
+matplotlib==3.9.0
+tqdm==4.66.4
+requests==2.32.3

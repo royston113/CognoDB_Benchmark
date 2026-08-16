@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+# raw dataset is fetched by scripts/download_dataset.py — don't bloat the repo with it
+data/*.txt
+data/*.txt.gz
+.DS_Store
+# NOTE: results/*.json, results/*.csv and charts/*.png are intentionally NOT
+# ignored — committed results are the evidence backing the README's tables.

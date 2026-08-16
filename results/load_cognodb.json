@@ -1,0 +1,10 @@
+{
+  "platform": "cognodb",
+  "node_count": 7115,
+  "edge_count": 103689,
+  "node_load_seconds": 3.2947113000009267,
+  "edge_load_seconds": 33.38424180000038,
+  "total_load_seconds": 36.67895310000131,
+  "nodes_per_second": 2159.5215337981203,
+  "relationships_per_second": 3105.9264613881037
+}

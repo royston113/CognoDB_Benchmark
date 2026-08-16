@@ -1,0 +1,10 @@
+{
+  "platform": "neo4j",
+  "node_count": 7115,
+  "edge_count": 103689,
+  "node_load_seconds": 1.0894857999992382,
+  "edge_load_seconds": 14.27882000000136,
+  "total_load_seconds": 15.368305800000599,
+  "nodes_per_second": 6530.603703145993,
+  "relationships_per_second": 7261.734513075318
+}

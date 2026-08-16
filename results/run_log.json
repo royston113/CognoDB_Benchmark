@@ -1,0 +1,6 @@
+{
+  "cognodb": {
+    "load": "ok",
+    "workloads": "FAILED: Couldn't connect to db-2f4b6d79.databases.cognodb.com:7687 (resolved to ('8.234.181.95:7687',)):\nConnection to 8.234.181.95:7687 closed with incomplete handshake response"
+  }
+}
